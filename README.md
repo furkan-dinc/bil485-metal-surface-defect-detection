@@ -21,14 +21,10 @@ Bu proje, endüstriyel çelik üretim hatlarında oluşan 6 farklı yüzey kusur
 
 ## 4. Kurulum ve Çalıştırma
 ```bash
-# 1. Gerekli kütüphaneleri yükleyin
 python3 -m pip install -r requirements.txt streamlit opencv-python-headless
 
-# 2. Veri setini hazırlayın
 python3 src/prepare_data.py
 
-# 3. Modelleri eğitin ve değerlendirin
 python3 src/train_and_evaluate.py
 
-# 4. Canlı Kalite Kontrol & Grad-CAM arayüzünü başlatın
 python3 -m streamlit run app/demo_app.py
